@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_social_club",
+  "scopeId": "77c7b12f974d0b90fc1cf4ef9153afe4",
+  "name": "Social Club Information System",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}

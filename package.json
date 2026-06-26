@@ -1,0 +1,25 @@
+{
+    "name": "x-snc-social-club-information-system",
+    "version": "1.0.0",
+    "description": "[BUILD AGENT GENERATED]:  Member management, event/activity application, and monthly fee posting platform for The Hong Kong Jockey Club Staff Social Club (SSC). Manages ~3,500 active members with card issuance, gym subscriptions, event applications via Service Catalog, and automated bank file generation for Wing Lung Bank credit card debit postings.",
+    "license": "UNLICENSED",
+    "imports": {
+        "#now:*": "./@types/servicenow/fluent/*/index.js"
+    },
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.7.1",
+        "@servicenow/glide": "27.0.5",
+        "@types/react": "18.3.12"
+    },
+    "dependencies": {
+        "react": "18.2.0",
+        "react-dom": "18.2.0",
+        "@servicenow/react-components": "^0.1.0"
+    }
+}
